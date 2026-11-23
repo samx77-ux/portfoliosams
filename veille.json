@@ -1,17 +1,17 @@
 [
   {
-    "titre": "Mistral fait de Singapour son siège Asie-Pacifique et un pôle de recherche",
-    "resume": "La licorne française Mistral AI poursuit son expansion internationale en implantant son siège pour la région Asie-Pacifique à Singapour. Cette nouvelle structure abritera également un pôle de recherche dédié afin d'adapter ses technologies aux spécificités des marchés locaux.",
-    "lien": "https://www.actuia.com/actualite/mistral-fait-de-singapour-son-siege-asie-pacifique-et-un-pole-de-recherche/"
+    "titre": "Les agents d'OpenAI surveillent mieux les entraînements qu'ils ne codent",
+    "resume": "Une étude montre que les agents d'intelligence artificielle développés par OpenAI s'avèrent plus efficaces pour superviser et contrôler les processus d'apprentissage des modèles que pour écrire du code. Cette découverte souligne que leur utilité actuelle réside principalement dans la gestion et le suivi des architectures d'IA plutôt que dans le développement logiciel autonome.",
+    "lien": "https://www.actuia.com/actualite/les-agents-dopenai-surveillent-mieux-les-entrainements-quils-ne-codent/"
   },
   {
-    "titre": "Au-delà de Siri, Apple développerait un agent IA qui agit à votre place",
-    "resume": "Apple travaillerait sur un nouvel agent d'intelligence artificielle autonome capable d'exécuter des actions et des tâches complexes directement à la place de l'utilisateur. Ce projet marquerait une évolution majeure par rapport aux fonctionnalités actuelles de l'assistant vocal Siri.",
-    "lien": "https://www.lebigdata.fr/au-dela-de-siri-apple-developperait-un-agent-ia-qui-agit-a-votre-place"
+    "titre": "La résolution mondiale sur l'IA à l'école vise d'abord les éditeurs",
+    "resume": "Une nouvelle orientation internationale établit des lignes directrices pour encadrer l'usage des technologies d'intelligence artificielle en milieu scolaire. Ce texte cible en priorité les éditeurs de contenus éducatifs, leur imposant de garantir la fiabilité des outils pédagogiques et la protection des données des élèves.",
+    "lien": "https://www.actuia.com/actualite/la-resolution-mondiale-sur-lia-a-lecole-vise-dabord-les-editeurs/"
   },
   {
-    "titre": "Microsoft lance une initiative pour rendre les agents d'IA vérifiables",
-    "resume": "Microsoft a présenté un projet visant à renforcer la sécurité, la transparence et la fiabilité des agents autonomes basés sur l'intelligence artificielle. L'objectif est d'offrir des mécanismes d'audit standardisés permettant de vérifier et d'encadrer rigoureusement leurs actions.",
-    "lien": "https://www.actuia.com/actualite/microsoft-lance-une-initiative-pour-rendre-les-agents-dia-verifiables/"
+    "titre": "Z.ai lance GLM-5.4 : l’IA a une drôle de méthode pour améliorer son raisonnement",
+    "resume": "L'entreprise Z.ai a dévoilé son nouveau modèle linguistique GLM-5.4, conçu pour franchir une étape majeure dans les capacités cognitives des machines. L'architecture s'appuie sur une approche d'apprentissage atypique afin de perfectionner la résolution de problèmes complexes et la logique interne du modèle.",
+    "lien": "https://www.lebigdata.fr/z-ai-lance-glm-5-4-lia-a-une-drole-de-methode-pour-ameliorer-son-raisonnement"
   }
 ]
