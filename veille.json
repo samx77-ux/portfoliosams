@@ -1,17 +1,17 @@
 [
   {
-    "titre": "SAP préparerait au moins 10 000 suppressions de postes en priorité dans le développement et la vente",
-    "resume": "Le géant des logiciels SAP envisage un vaste plan de restructuration touchant au moins 10 000 employés afin de réorienter ses investissements vers l'intelligence artificielle. Cette réorganisation affectera principalement les équipes de développement et de vente pour adapter l'entreprise aux nouvelles exigences technologiques.",
-    "lien": "https://www.actuia.com/actualite/sap-preparerait-au-moins-10-000-suppressions-de-postes-en-priorite-dans-le-developpement-et-la-vente/"
-  },
-  {
-    "titre": "OpenAI revendique une limite de vitesse pour le calcul qui fait tourner l'IA",
-    "resume": "OpenAI met en garde contre des contraintes matérielles et physiques qui plafonnent la vitesse de montée en charge des infrastructures de calcul. Ce constat oblige l'industrie à chercher de nouvelles méthodes d'optimisation plutôt que de compter uniquement sur l'augmentation brute de la puissance des serveurs.",
-    "lien": "https://www.actuia.com/actualite/openai-revendique-une-limite-de-vitesse-pour-le-calcul-qui-fait-tourner-lia/"
-  },
-  {
     "titre": "Tidal bannit la musique générée par IA : 29 millions de titres vont disparaître",
-    "resume": "La plateforme de streaming Tidal a décidé d'interdire l'accès aux morceaux entièrement créés par intelligence artificielle pour préserver les revenus des artistes humains. Cette décision radicale va entraîner le retrait de près de 29 millions de pistes de son catalogue actuel.",
+    "resume": "La plateforme de streaming Tidal a pris la décision de supprimer l'ensemble des morceaux conçus par intelligence artificielle de son catalogue. Cette mesure d'envergure entraîne la disparition de 29 millions de pistes pour valoriser la création artistique humaine.",
     "lien": "https://www.lebigdata.fr/tidal-bannit-la-musique-generee-par-ia-29-millions-de-titres-vont-disparaitre"
+  },
+  {
+    "titre": "Le frein voulu par Anthropic et OpenAI touche déjà leurs clients",
+    "resume": "Les géants de l'intelligence artificielle OpenAI et Anthropic ont mis en place de nouvelles restrictions sur la puissance de calcul disponible. Ces limitations d'accès impactent désormais directement les entreprises et développeurs qui s'appuient sur leurs API.",
+    "lien": "https://www.actuia.com/actualite/le-frein-voulu-par-anthropic-et-openai-touche-deja-leurs-clients/"
+  },
+  {
+    "titre": "Meta glisse Muse dans vos messages privés d’Instagram : qu’est-ce que ça change ?",
+    "resume": "Meta poursuit l'intégration massive de l'IA en intégrant son modèle Muse directement dans la messagerie d'Instagram. Les utilisateurs peuvent désormais générer et modifier des images personnalisées au cours de leurs conversations privées.",
+    "lien": "https://www.lebigdata.fr/meta-glisse-muse-dans-vos-messages-prives-dinstagram-quest-ce-que-ca-change"
   }
 ]
