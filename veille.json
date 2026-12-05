@@ -1,17 +1,17 @@
 [
   {
-    "titre": "Tidal bannit la musique générée par IA : 29 millions de titres vont disparaître",
-    "resume": "La plateforme de streaming Tidal a pris la décision de supprimer l'ensemble des morceaux conçus par intelligence artificielle de son catalogue. Cette mesure d'envergure entraîne la disparition de 29 millions de pistes pour valoriser la création artistique humaine.",
-    "lien": "https://www.lebigdata.fr/tidal-bannit-la-musique-generee-par-ia-29-millions-de-titres-vont-disparaitre"
+    "titre": "INC Ransom affirme avoir volé 650 Go à Nvidia, dont des documents sur Vera Rubin",
+    "resume": "Le groupe de rançongiciels INC Ransom revendique le vol de 650 Go de données confidentielles appartenant au géant des puces d'IA Nvidia. Cette cyberattaque ciblerait notamment des informations stratégiques sur la future architecture d'accélérateurs nommée Vera Rubin.",
+    "lien": "https://www.actuia.com/actualite/inc-ransom-affirme-avoir-vole-650-go-a-nvidia-dont-des-documents-sur-vera-rubin/"
+  },
+  {
+    "titre": "L’Europe lance son IA open source : ce nouveau modèle mise sur 35 langues",
+    "resume": "L'Union européenne franchit une étape majeure pour sa souveraineté numérique en déployant un nouveau modèle d'intelligence artificielle open source. Conçue pour refléter la diversité du continent, cette initiative prend en charge 35 langues et vise à offrir une alternative souveraine aux géants américains et chinois.",
+    "lien": "https://www.lebigdata.fr/leurope-lance-son-ia-open-source-ce-nouveau-modele-mise-sur-35-langues"
   },
   {
     "titre": "Le frein voulu par Anthropic et OpenAI touche déjà leurs clients",
-    "resume": "Les géants de l'intelligence artificielle OpenAI et Anthropic ont mis en place de nouvelles restrictions sur la puissance de calcul disponible. Ces limitations d'accès impactent désormais directement les entreprises et développeurs qui s'appuient sur leurs API.",
+    "resume": "Anthropic et OpenAI ont commencé à brider délibérément la vitesse d'exécution et les accès à leurs derniers modèles avancés pour des raisons de sécurité. Ces nouvelles restrictions imposées par les leaders du secteur impactent déjà les performances des entreprises et développeurs appuyant leurs services sur ces API.",
     "lien": "https://www.actuia.com/actualite/le-frein-voulu-par-anthropic-et-openai-touche-deja-leurs-clients/"
-  },
-  {
-    "titre": "Meta glisse Muse dans vos messages privés d’Instagram : qu’est-ce que ça change ?",
-    "resume": "Meta poursuit l'intégration massive de l'IA en intégrant son modèle Muse directement dans la messagerie d'Instagram. Les utilisateurs peuvent désormais générer et modifier des images personnalisées au cours de leurs conversations privées.",
-    "lien": "https://www.lebigdata.fr/meta-glisse-muse-dans-vos-messages-prives-dinstagram-quest-ce-que-ca-change"
   }
 ]
