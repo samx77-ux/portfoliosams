@@ -1,17 +1,17 @@
 [
   {
     "titre": "INC Ransom affirme avoir volé 650 Go à Nvidia, dont des documents sur Vera Rubin",
-    "resume": "Le groupe de rançongiciels INC Ransom revendique le vol de 650 Go de données confidentielles appartenant au géant des puces d'IA Nvidia. Cette cyberattaque ciblerait notamment des informations stratégiques sur la future architecture d'accélérateurs nommée Vera Rubin.",
+    "resume": "Le groupe de cybercriminels INC Ransom prétend avoir dérobé 650 Go de données confidentielles appartenant au géant des puces Nvidia. Parmi les fichiers compromis figureraient des documents stratégiques concernant leur future architecture de processeurs baptisée Vera Rubin.",
     "lien": "https://www.actuia.com/actualite/inc-ransom-affirme-avoir-vole-650-go-a-nvidia-dont-des-documents-sur-vera-rubin/"
   },
   {
-    "titre": "L’Europe lance son IA open source : ce nouveau modèle mise sur 35 langues",
-    "resume": "L'Union européenne franchit une étape majeure pour sa souveraineté numérique en déployant un nouveau modèle d'intelligence artificielle open source. Conçue pour refléter la diversité du continent, cette initiative prend en charge 35 langues et vise à offrir une alternative souveraine aux géants américains et chinois.",
-    "lien": "https://www.lebigdata.fr/leurope-lance-son-ia-open-source-ce-nouveau-modele-mise-sur-35-langues"
+    "titre": "MedGemma 2 : Google lance une IA médicale qui fonctionne même sans Internet",
+    "resume": "Google a dévoilé MedGemma 2, un nouveau modèle d'intelligence artificielle spécialisé dans le domaine de la santé capable de s'exécuter en local. Cette avancée permet d'apporter des outils d'aide au diagnostic médical dans des zones isolées ou dépourvues de connexion réseau.",
+    "lien": "https://www.lebigdata.fr/medgemma-2-google-lance-une-ia-medicale-qui-fonctionne-meme-sans-internet"
   },
   {
     "titre": "Le frein voulu par Anthropic et OpenAI touche déjà leurs clients",
-    "resume": "Anthropic et OpenAI ont commencé à brider délibérément la vitesse d'exécution et les accès à leurs derniers modèles avancés pour des raisons de sécurité. Ces nouvelles restrictions imposées par les leaders du secteur impactent déjà les performances des entreprises et développeurs appuyant leurs services sur ces API.",
+    "resume": "Les mesures de régulation et de sécurité volontairement appliquées par Anthropic et OpenAI commencent à impacter directement leurs utilisateurs. De nombreuses entreprises clientes constatent désormais des limitations d'accès et de performances sur leurs applications dépendantes de ces modèles.",
     "lien": "https://www.actuia.com/actualite/le-frein-voulu-par-anthropic-et-openai-touche-deja-leurs-clients/"
   }
 ]
