@@ -1,17 +1,17 @@
 [
   {
     "titre": "INC Ransom affirme avoir volé 650 Go à Nvidia, dont des documents sur Vera Rubin",
-    "resume": "Le groupe de cybercriminels INC Ransom prétend avoir dérobé 650 Go de données confidentielles appartenant au géant des puces Nvidia. Parmi les fichiers compromis figureraient des documents stratégiques concernant leur future architecture de processeurs baptisée Vera Rubin.",
+    "resume": "Le groupe de cybercriminels INC Ransom revendique le vol de 650 gigaoctets de données confidentielles appartenant au géant des puces Nvidia. Cette fuite massive inclurait notamment des documents stratégiques concernant la future architecture d'intelligence artificielle baptisée Vera Rubin.",
     "lien": "https://www.actuia.com/actualite/inc-ransom-affirme-avoir-vole-650-go-a-nvidia-dont-des-documents-sur-vera-rubin/"
   },
   {
-    "titre": "MedGemma 2 : Google lance une IA médicale qui fonctionne même sans Internet",
-    "resume": "Google a dévoilé MedGemma 2, un nouveau modèle d'intelligence artificielle spécialisé dans le domaine de la santé capable de s'exécuter en local. Cette avancée permet d'apporter des outils d'aide au diagnostic médical dans des zones isolées ou dépourvues de connexion réseau.",
-    "lien": "https://www.lebigdata.fr/medgemma-2-google-lance-une-ia-medicale-qui-fonctionne-meme-sans-internet"
+    "titre": "Le frein voulu par Anthropic et OpenAI touche déjà leurs clients",
+    "resume": "Les deux leaders de l'IA générative ont décidé de ralentir le rythme de leurs déploiements pour renforcer la sécurité et la maîtrise de leurs modèles. Cette stratégie commence à impacter directement leurs clients professionnels, confrontés à des restrictions d'accès et des ajustements d'intégration.",
+    "lien": "https://www.actuia.com/actualite/le-frein-voulu-par-anthropic-et-openai-touche-deja-leurs-clients/"
   },
   {
-    "titre": "Le frein voulu par Anthropic et OpenAI touche déjà leurs clients",
-    "resume": "Les mesures de régulation et de sécurité volontairement appliquées par Anthropic et OpenAI commencent à impacter directement leurs utilisateurs. De nombreuses entreprises clientes constatent désormais des limitations d'accès et de performances sur leurs applications dépendantes de ces modèles.",
-    "lien": "https://www.actuia.com/actualite/le-frein-voulu-par-anthropic-et-openai-touche-deja-leurs-clients/"
+    "titre": "Amazon et Microsoft ont six mois pour revoir les règles de leur cloud en Europe",
+    "resume": "Les autorités européennes ont accordé un délai de six mois aux deux géants de la tech pour adapter leurs pratiques contractuelles et techniques du cloud. Cette mesure vise à garantir la souveraineté des données et à favoriser une concurrence équitable pour le marché européen.",
+    "lien": "https://www.lebigdata.fr/amazon-et-microsoft-ont-six-mois-pour-revoir-les-regles-de-leur-cloud-en-europe"
   }
 ]
