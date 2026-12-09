@@ -1,17 +1,17 @@
 [
   {
+    "titre": "Gemini Minis : Google dévoile des agents IA avec leur propre adresse e-mail et Drive",
+    "resume": "Google a dévoilé les Gemini Minis, des agents d'intelligence artificielle autonomes dotés de leur propre adresse e-mail et d'un espace Google Drive. Cette nouveauté permet à ces assistants de stocker des fichiers et de communiquer directement pour exécuter des tâches complexes.",
+    "lien": "https://www.lebigdata.fr/gemini-minis-google-devoile-des-agents-ia-avec-leur-propre-adresse-e-mail-et-drive"
+  },
+  {
+    "titre": "Deepfakes : YouTube peut désormais retrouver les vidéos qui usurpent votre visage",
+    "resume": "YouTube met en place une nouvelle fonctionnalité permettant d'identifier automatiquement les vidéos qui utilisent le visage d'une personne via des deepfakes. Cet outil vise à protéger les utilisateurs contre la désinformation et l'usurpation d'identité générée par l'intelligence artificielle.",
+    "lien": "https://www.lebigdata.fr/deepfakes-youtube-peut-desormais-retrouver-les-videos-qui-usurpent-votre-visage"
+  },
+  {
     "titre": "INC Ransom affirme avoir volé 650 Go à Nvidia, dont des documents sur Vera Rubin",
-    "resume": "Le groupe de cybercriminels INC Ransom revendique le vol de 650 gigaoctets de données confidentielles appartenant au géant des puces Nvidia. Cette fuite massive inclurait notamment des documents stratégiques concernant la future architecture d'intelligence artificielle baptisée Vera Rubin.",
+    "resume": "Le groupe de pirates informatiques INC Ransom affirme avoir dérobé 650 Gigaoctets de données confidentielles au leader des puces d'IA, Nvidia. Cette fuite massive inclurait des documents stratégiques concernant la future architecture matérielle de l'entreprise, baptisée Vera Rubin.",
     "lien": "https://www.actuia.com/actualite/inc-ransom-affirme-avoir-vole-650-go-a-nvidia-dont-des-documents-sur-vera-rubin/"
-  },
-  {
-    "titre": "Le frein voulu par Anthropic et OpenAI touche déjà leurs clients",
-    "resume": "Les deux leaders de l'IA générative ont décidé de ralentir le rythme de leurs déploiements pour renforcer la sécurité et la maîtrise de leurs modèles. Cette stratégie commence à impacter directement leurs clients professionnels, confrontés à des restrictions d'accès et des ajustements d'intégration.",
-    "lien": "https://www.actuia.com/actualite/le-frein-voulu-par-anthropic-et-openai-touche-deja-leurs-clients/"
-  },
-  {
-    "titre": "Amazon et Microsoft ont six mois pour revoir les règles de leur cloud en Europe",
-    "resume": "Les autorités européennes ont accordé un délai de six mois aux deux géants de la tech pour adapter leurs pratiques contractuelles et techniques du cloud. Cette mesure vise à garantir la souveraineté des données et à favoriser une concurrence équitable pour le marché européen.",
-    "lien": "https://www.lebigdata.fr/amazon-et-microsoft-ont-six-mois-pour-revoir-les-regles-de-leur-cloud-en-europe"
   }
 ]
