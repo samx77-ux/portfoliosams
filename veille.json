@@ -1,17 +1,17 @@
 [
   {
-    "titre": "Gemini Minis : Google dévoile des agents IA avec leur propre adresse e-mail et Drive",
-    "resume": "Google a dévoilé les Gemini Minis, des agents d'intelligence artificielle autonomes dotés de leur propre adresse e-mail et d'un espace Google Drive. Cette nouveauté permet à ces assistants de stocker des fichiers et de communiquer directement pour exécuter des tâches complexes.",
-    "lien": "https://www.lebigdata.fr/gemini-minis-google-devoile-des-agents-ia-avec-leur-propre-adresse-e-mail-et-drive"
+    "titre": "Meta FAIR reconstruit l'image, le son et les dialogues de films à partir de l'IRM",
+    "resume": "Des chercheurs de Meta FAIR sont parvenus à reconstruire des séquences vidéo, audio et de dialogues en analysant l'activité cérébrale de sujets via l'imagerie par résonance magnétique. Cette avancée majeure ouvre de nouvelles perspectives pour le décodage de la pensée humaine et les interfaces cerveau-machine.",
+    "lien": "https://www.actuia.com/actualite/meta-fair-reconstruit-limage-le-son-et-les-dialogues-de-films-a-partir-de-lirm/"
   },
   {
-    "titre": "Deepfakes : YouTube peut désormais retrouver les vidéos qui usurpent votre visage",
-    "resume": "YouTube met en place une nouvelle fonctionnalité permettant d'identifier automatiquement les vidéos qui utilisent le visage d'une personne via des deepfakes. Cet outil vise à protéger les utilisateurs contre la désinformation et l'usurpation d'identité générée par l'intelligence artificielle.",
-    "lien": "https://www.lebigdata.fr/deepfakes-youtube-peut-desormais-retrouver-les-videos-qui-usurpent-votre-visage"
+    "titre": "WSP-Harness aide une IA à corriger un autre modèle en réécrivant directement ses poids",
+    "resume": "Cet outil innovant permet à un système d'IA d'intervenir directement sur les paramètres internes d'un autre modèle afin de corriger ses erreurs de fonctionnement. Cette méthode de réécriture ciblée des poids offre une alternative très prometteuse aux méthodes coûteuses de réentraînement complet.",
+    "lien": "https://www.actuia.com/actualite/wsp-harness-aide-une-ia-a-corriger-un-autre-modele-en-reecrivant-directement-ses-poids/"
   },
   {
-    "titre": "INC Ransom affirme avoir volé 650 Go à Nvidia, dont des documents sur Vera Rubin",
-    "resume": "Le groupe de pirates informatiques INC Ransom affirme avoir dérobé 650 Gigaoctets de données confidentielles au leader des puces d'IA, Nvidia. Cette fuite massive inclurait des documents stratégiques concernant la future architecture matérielle de l'entreprise, baptisée Vera Rubin.",
-    "lien": "https://www.actuia.com/actualite/inc-ransom-affirme-avoir-vole-650-go-a-nvidia-dont-des-documents-sur-vera-rubin/"
+    "titre": "« Pourquoi le ciel est bleu ? » : voici combien d’eau et d’électricité consomment vos questions à ChatGPT",
+    "resume": "Une nouvelle analyse met en lumière l'empreinte environnementale concrète générée par le traitement des requêtes quotidiennes adressées aux grands modèles de langage. La consommation importante d'eau pour le refroidissement des datacenters et d'électricité souleve de nouveaux défis écologiques pour le secteur de l'IA.",
+    "lien": "https://www.lebigdata.fr/pourquoi-le-ciel-est-bleu-voici-combien-deau-et-delectricite-consomment-vos-questions-a-chatgpt"
   }
 ]
