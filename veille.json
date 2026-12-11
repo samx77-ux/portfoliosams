@@ -1,17 +1,17 @@
 [
   {
-    "titre": "Meta FAIR reconstruit l'image, le son et les dialogues de films à partir de l'IRM",
-    "resume": "Des chercheurs de Meta FAIR sont parvenus à reconstruire des séquences vidéo, audio et de dialogues en analysant l'activité cérébrale de sujets via l'imagerie par résonance magnétique. Cette avancée majeure ouvre de nouvelles perspectives pour le décodage de la pensée humaine et les interfaces cerveau-machine.",
-    "lien": "https://www.actuia.com/actualite/meta-fair-reconstruit-limage-le-son-et-les-dialogues-de-films-a-partir-de-lirm/"
+    "titre": "L'UE prépare des procédures AI Act contre OpenAI et Anthropic, selon Bloomberg",
+    "resume": "L'Union européenne envisage d'initier des démarches contre OpenAI et Anthropic dans le cadre de la mise en application du nouvel AI Act. Ces actions visent à vérifier la conformité des modèles d'IA générative majeurs aux exigences européennes en matière de transparence et de sécurité.",
+    "lien": "https://www.actuia.com/actualite/lue-prepare-des-procedures-ai-act-contre-openai-et-anthropic-selon-bloomberg/"
   },
   {
-    "titre": "WSP-Harness aide une IA à corriger un autre modèle en réécrivant directement ses poids",
-    "resume": "Cet outil innovant permet à un système d'IA d'intervenir directement sur les paramètres internes d'un autre modèle afin de corriger ses erreurs de fonctionnement. Cette méthode de réécriture ciblée des poids offre une alternative très prometteuse aux méthodes coûteuses de réentraînement complet.",
-    "lien": "https://www.actuia.com/actualite/wsp-harness-aide-une-ia-a-corriger-un-autre-modele-en-reecrivant-directement-ses-poids/"
+    "titre": "Nvidia énumère les sujets des enquêtes de la SEC et de la Justice",
+    "resume": "Nvidia a publiquement détaillé les thématiques ciblées par les investigations menées par la SEC et le ministère de la Justice américain. Les autorités examinent notamment les pratiques commerciales du leader mondial des puces IA et d'éventuels abus de position dominante.",
+    "lien": "https://www.actuia.com/actualite/nvidia-enumere-les-sujets-des-enquetes-de-la-sec-et-de-la-justice/"
   },
   {
-    "titre": "« Pourquoi le ciel est bleu ? » : voici combien d’eau et d’électricité consomment vos questions à ChatGPT",
-    "resume": "Une nouvelle analyse met en lumière l'empreinte environnementale concrète générée par le traitement des requêtes quotidiennes adressées aux grands modèles de langage. La consommation importante d'eau pour le refroidissement des datacenters et d'électricité souleve de nouveaux défis écologiques pour le secteur de l'IA.",
-    "lien": "https://www.lebigdata.fr/pourquoi-le-ciel-est-bleu-voici-combien-deau-et-delectricite-consomment-vos-questions-a-chatgpt"
+    "titre": "Le DMA impose à AWS et Azure des règles sur les données de leurs clients",
+    "resume": "En vertu du Digital Markets Act (DMA), les géants du cloud AWS et Azure doivent désormais se plier à des règles strictes sur l'utilisation des données clients. Cette réglementation cherche à empêcher le verrouillage des entreprises et à garantir un marché plus ouvert pour les infrastructures hébergeant l'IA.",
+    "lien": "https://www.actuia.com/actualite/le-dma-impose-a-aws-et-azure-des-regles-sur-les-donnees-de-leurs-clients/"
   }
 ]
