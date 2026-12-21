@@ -1,17 +1,17 @@
 [
   {
-    "titre": "OpenAI lance GPT-Live-1.2, son nouveau modèle vocal avec vidéo en temps réel",
-    "resume": "OpenAI a dévoilé GPT-Live-1.2, une mise à jour capable de traiter simultanément la voix et le flux vidéo en direct. Cette innovation vise à rendre les interactions avec l'intelligence artificielle beaucoup plus naturelles et instantanées.",
-    "lien": "https://www.lebigdata.fr/openai-lance-gpt-live-1-2-son-nouveau-modele-vocal-avec-video-en-temps-reel"
-  },
-  {
-    "titre": "Google lance Gemini Helium : plus de vitesse, 40 % de tokens en moins",
-    "resume": "Google a présenté Gemini Helium, une version optimisée de son modèle d'IA conçue pour accélérer le traitement des requêtes. En réduisant de 40 % le nombre de tokens utilisés, ce modèle permet une baisse significative des coûts d'exécution pour les développeurs.",
-    "lien": "https://www.lebigdata.fr/google-lance-gemini-helium-plus-de-vitesse-40-de-tokens-en-moins"
-  },
-  {
     "titre": "Les agents d'IA coûtent plus que prévu à trois grandes entreprises sur quatre",
-    "resume": "Une vaste étude révèle que 75 % des grandes entreprises font face à des dépenses supérieures aux prévisions lors du déploiement d'agents d'IA. Ce dépassement budgétaire est principalement lié à la complexité d'intégration et aux besoins de calcul plus élevés que prévu.",
+    "resume": "Une récente analyse montre que la majorité des grandes entreprises font face à des coûts de déploiement d'agents d'IA nettement supérieurs à leurs estimations initiales. Cette hausse budgétaire découle principalement de la complexité d'intégration et de la forte consommation de ressources de calcul.",
     "lien": "https://www.actuia.com/actualite/les-agents-dia-coutent-plus-que-prevu-a-trois-grandes-entreprises-sur-quatre/"
+  },
+  {
+    "titre": "DeepSeek accélère les agents de son modèle V4.1 Flash à prix inchangé",
+    "resume": "L'entreprise DeepSeek a optimisé son modèle V4.1 Flash afin d'augmenter significativement la vitesse d'exécution de ses agents autonomes. Cette hausse majeure des performances est directement mise à disposition des utilisateurs sans la moindre augmentation de tarif.",
+    "lien": "https://www.actuia.com/actualite/deepseek-accelere-les-agents-de-son-modele-v41-flash-a-prix-inchange/"
+  },
+  {
+    "titre": "Impact de l’IA sur la santé mentale et le travail, Anaïs Roux (teale), « chez les étudiants en souffrance, le recours à l’IA arrive presque à égalité avec les psys »",
+    "resume": "Un nombre croissant de jeunes en difficulté psychologique se tournent désormais vers des intelligences artificielles pour trouver une forme de soutien. Ce phénomène inédit place aujourd'hui l'usage des chatbots conversationnels presque au même niveau que les consultations chez un professionnel de santé.",
+    "lien": "https://www.lebigdata.fr/impact-ia-sante-mentale-travail-anais-roux-teale"
   }
 ]
