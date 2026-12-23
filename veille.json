@@ -1,17 +1,17 @@
 [
   {
     "titre": "Les agents d'IA coûtent plus que prévu à trois grandes entreprises sur quatre",
-    "resume": "Une récente analyse montre que la majorité des grandes entreprises font face à des coûts de déploiement d'agents d'IA nettement supérieurs à leurs estimations initiales. Cette hausse budgétaire découle principalement de la complexité d'intégration et de la forte consommation de ressources de calcul.",
+    "resume": "Une étude révèle que 75 % des grandes entreprises dépassent leur budget initial lors du déploiement d'agents d'intelligence artificielle. Cette dérive financière s'explique principalement par des coûts d'infrastructures sous-estimés et des difficultés d'intégration technique.",
     "lien": "https://www.actuia.com/actualite/les-agents-dia-coutent-plus-que-prevu-a-trois-grandes-entreprises-sur-quatre/"
   },
   {
-    "titre": "DeepSeek accélère les agents de son modèle V4.1 Flash à prix inchangé",
-    "resume": "L'entreprise DeepSeek a optimisé son modèle V4.1 Flash afin d'augmenter significativement la vitesse d'exécution de ses agents autonomes. Cette hausse majeure des performances est directement mise à disposition des utilisateurs sans la moindre augmentation de tarif.",
-    "lien": "https://www.actuia.com/actualite/deepseek-accelere-les-agents-de-son-modele-v41-flash-a-prix-inchange/"
+    "titre": "Les puces IA d’Intel ouvrent une alternative cloud de 22 milliards de dollars en Chine",
+    "resume": "Les puces d'intelligence artificielle d'Intel offrent une solution stratégique sur le marché chinois face aux restrictions d'exportation américaines. Ce repositionnement permet d'alimenter un marché local du cloud estimé à 22 milliards de dollars.",
+    "lien": "https://www.lebigdata.fr/achats-cloud-puces-ia-intel-chine-22-milliards"
   },
   {
-    "titre": "Impact de l’IA sur la santé mentale et le travail, Anaïs Roux (teale), « chez les étudiants en souffrance, le recours à l’IA arrive presque à égalité avec les psys »",
-    "resume": "Un nombre croissant de jeunes en difficulté psychologique se tournent désormais vers des intelligences artificielles pour trouver une forme de soutien. Ce phénomène inédit place aujourd'hui l'usage des chatbots conversationnels presque au même niveau que les consultations chez un professionnel de santé.",
-    "lien": "https://www.lebigdata.fr/impact-ia-sante-mentale-travail-anais-roux-teale"
+    "titre": "Comment Uber veut rester indispensable avec les robotaxis",
+    "resume": "Uber multiplie les partenariats stratégiques avec les constructeurs de véhicules autonomes afin d'intégrer leurs flottes directement dans son application. L'entreprise ambitionne de devenir l'intermédiaire commercial incontournable de la mobilité autonome mondiale.",
+    "lien": "https://www.lebigdata.fr/uber-weride-robotaxis-londres"
   }
 ]
