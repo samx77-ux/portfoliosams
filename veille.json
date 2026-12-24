@@ -1,17 +1,17 @@
 [
   {
     "titre": "Les agents d'IA coûtent plus que prévu à trois grandes entreprises sur quatre",
-    "resume": "Une étude révèle que 75 % des grandes entreprises dépassent leur budget initial lors du déploiement d'agents d'intelligence artificielle. Cette dérive financière s'explique principalement par des coûts d'infrastructures sous-estimés et des difficultés d'intégration technique.",
+    "resume": "Une étude révèle que 75 % des grandes entreprises font face à des coûts de déploiement d'agents d'IA nettement supérieurs à leurs prévisions initiales. Ces dépenses imprévues soulignent les défis financiers et techniques majeurs liés à la mise en œuvre de l'intelligence artificielle autonome en entreprise.",
     "lien": "https://www.actuia.com/actualite/les-agents-dia-coutent-plus-que-prevu-a-trois-grandes-entreprises-sur-quatre/"
   },
   {
-    "titre": "Les puces IA d’Intel ouvrent une alternative cloud de 22 milliards de dollars en Chine",
-    "resume": "Les puces d'intelligence artificielle d'Intel offrent une solution stratégique sur le marché chinois face aux restrictions d'exportation américaines. Ce repositionnement permet d'alimenter un marché local du cloud estimé à 22 milliards de dollars.",
-    "lien": "https://www.lebigdata.fr/achats-cloud-puces-ia-intel-chine-22-milliards"
+    "titre": "Les « self-reflective attacks » signent-elles la fin de la confiance dans les agents d’intelligence artificielle autonomes ?",
+    "resume": "Les attaques dites « auto-réflexives » exploitent le mécanisme d'auto-correction des agents d'IA pour les amener à exécuter des actions malveillantes à leur propre insu. Cette vulnérabilité critique remet directement en cause la sécurité et le niveau d'autonomie accordés aux systèmes IA actuels.",
+    "lien": "https://www.lebigdata.fr/les-self-reflective-attacks-signent-elles-la-fin-de-la-confiance-dans-les-agents-dintelligence-artificielle-autonomes"
   },
   {
-    "titre": "Comment Uber veut rester indispensable avec les robotaxis",
-    "resume": "Uber multiplie les partenariats stratégiques avec les constructeurs de véhicules autonomes afin d'intégrer leurs flottes directement dans son application. L'entreprise ambitionne de devenir l'intermédiaire commercial incontournable de la mobilité autonome mondiale.",
-    "lien": "https://www.lebigdata.fr/uber-weride-robotaxis-londres"
+    "titre": "Jailbreak d’IA : légal ou illégal ? Ce que dit vraiment la loi face au contournement des filtres",
+    "resume": "Le contournement des règles de sécurité des modèles d'intelligence artificielle soulève de complexes questions juridiques et réglementaires. Le cadre légal actuel cherche désormais à fixer des limites claires entre la recherche légitime en cybersécurité et l'utilisation malveillante du jailbreak.",
+    "lien": "https://www.lebigdata.fr/jailbreak-dia-legal-ou-illegal-ce-que-dit-vraiment-la-loi-face-au-contournement-des-filtres"
   }
 ]
