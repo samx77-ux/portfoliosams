@@ -1,17 +1,17 @@
 [
   {
     "titre": "Cyberattaques par IA : l’ANSSI et la DGSE recommandent d’anticiper des coupures d’Internet",
-    "resume": "Face à la sophistication croissante des cyberattaques dopées à l'intelligence artificielle, les services de renseignement français recommandent une vigilance accrue. L'ANSSI et la DGSE préconisent ainsi aux organisations de se préparer à de potentielles coupures majeures du réseau Internet.",
+    "resume": "Face à la sophistication croissante des cyberattaques générées par intelligence artificielle, les autorités françaises de sécurité recommandent aux organisations d'anticiper de potentielles ruptures de connectivité. Cette mise en garde vise à renforcer la résilience des infrastructures stratégiques contre des offensives automatisées de grande ampleur.",
     "lien": "https://www.lebigdata.fr/cyberattaques-par-ia-lanssi-et-la-dgse-recommandent-danticiper-des-coupures-dinternet"
   },
   {
     "titre": "Les agents d'IA coûtent plus que prévu à trois grandes entreprises sur quatre",
-    "resume": "Une étude révèle que 75 % des grandes organisations font face à des coûts d'intégration d'agents d'IA nettement supérieurs à leurs estimations initiales. Ce constat souligne les complexités financières et techniques encore sous-évaluées lors du déploiement de ces outils autonomes.",
+    "resume": "Selon une récente analyse, 75 % des grandes entreprises font face à des dépenses d'intégration et de fonctionnement de leurs agents d'IA supérieures aux budgets prévus. Ce surcoût inattendu contraint les organisations à réévaluer la rentabilité réelle et les modalités de déploiement de ces technologies.",
     "lien": "https://www.actuia.com/actualite/les-agents-dia-coutent-plus-que-prevu-a-trois-grandes-entreprises-sur-quatre/"
   },
   {
-    "titre": "LookAtMyQuant fait tenir un modèle de 35 milliards de paramètres dans 12 Go de mémoire",
-    "resume": "La technique d'optimisation LookAtMyQuant parvient à exécuter un modèle de 35 milliards de paramètres sur une carte graphique grand public ne disposant que de 12 Go de VRAM. Cette prouesse facilite l'accès local à des intelligences artificielles puissantes sans dépendre d'infrastructures informatiques lourdes et coûteuses.",
-    "lien": "https://www.actuia.com/actualite/lookatmyquant-fait-tenir-un-modele-de-35-milliards-de-parametres-dans-12-go-de-memoire/"
+    "titre": "DeepSeek accélère les agents de son modèle V4.1 Flash à prix inchangé",
+    "resume": "L'entreprise DeepSeek a optimisé son modèle V4.1 Flash pour accroître nettement la vitesse de traitement de ses agents autonomes. Cette hausse significative des performances est proposée sans aucune augmentation de tarif pour les utilisateurs et développeurs.",
+    "lien": "https://www.actuia.com/actualite/deepseek-accelere-les-agents-de-son-modele-v41-flash-a-prix-inchange/"
   }
 ]
