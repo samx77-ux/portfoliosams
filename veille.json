@@ -1,17 +1,17 @@
 [
   {
-    "titre": "Cyberattaques par IA : l’ANSSI et la DGSE recommandent d’anticiper des coupures d’Internet",
-    "resume": "Face à la sophistication croissante des cyberattaques générées par intelligence artificielle, les autorités françaises de sécurité recommandent aux organisations d'anticiper de potentielles ruptures de connectivité. Cette mise en garde vise à renforcer la résilience des infrastructures stratégiques contre des offensives automatisées de grande ampleur.",
-    "lien": "https://www.lebigdata.fr/cyberattaques-par-ia-lanssi-et-la-dgse-recommandent-danticiper-des-coupures-dinternet"
-  },
-  {
     "titre": "Les agents d'IA coûtent plus que prévu à trois grandes entreprises sur quatre",
-    "resume": "Selon une récente analyse, 75 % des grandes entreprises font face à des dépenses d'intégration et de fonctionnement de leurs agents d'IA supérieures aux budgets prévus. Ce surcoût inattendu contraint les organisations à réévaluer la rentabilité réelle et les modalités de déploiement de ces technologies.",
+    "resume": "Selon une étude récente, 75 % des grandes entreprises constatent des coûts de déploiement d'agents d'IA bien supérieurs à leurs prévisions initiales. Cette situation s'explique principalement par la complexité d'intégration et les besoins massifs en ressources informatiques.",
     "lien": "https://www.actuia.com/actualite/les-agents-dia-coutent-plus-que-prevu-a-trois-grandes-entreprises-sur-quatre/"
   },
   {
-    "titre": "DeepSeek accélère les agents de son modèle V4.1 Flash à prix inchangé",
-    "resume": "L'entreprise DeepSeek a optimisé son modèle V4.1 Flash pour accroître nettement la vitesse de traitement de ses agents autonomes. Cette hausse significative des performances est proposée sans aucune augmentation de tarif pour les utilisateurs et développeurs.",
-    "lien": "https://www.actuia.com/actualite/deepseek-accelere-les-agents-de-son-modele-v41-flash-a-prix-inchange/"
+    "titre": "Cyberattaques par IA : l’ANSSI et la DGSE recommandent d’anticiper des coupures d’Internet",
+    "resume": "L'ANSSI et la DGSE mettent en garde contre l'émergence de cyberattaques d'une ampleur inédite orchestrées par des intelligences artificielles. Les services de renseignement et de sécurité français recommandent donc d'anticiper de potentielles coupures majeures du réseau Internet.",
+    "lien": "https://www.lebigdata.fr/cyberattaques-par-ia-lanssi-et-la-dgse-recommandent-danticiper-des-coupures-dinternet"
+  },
+  {
+    "titre": "Les « self-reflective attacks » signent-elles la fin de la confiance dans les agents d’intelligence artificielle autonomes ?",
+    "resume": "Les « self-reflective attacks » exploitent les mécanismes d'auto-réflexion des agents d'IA autonomes pour détourner leur fonctionnement à des fins malveillantes. Cette nouvelle vulnérabilité remet gravement en question la fiabilité et la sécurité de ces systèmes indépendants.",
+    "lien": "https://www.lebigdata.fr/les-self-reflective-attacks-signent-elles-la-fin-de-la-confiance-dans-les-agents-dintelligence-artificielle-autonomes"
   }
 ]
