@@ -1,17 +1,17 @@
 [
   {
+    "titre": "OpenAI ralentit au T4 2026, 13,5 milliards brûlés pèsent sur son IPO 2027",
+    "resume": "OpenAI fait face à un ralentissement de sa croissance tout en enregistrant d'importantes pertes financières qui atteignent 13,5 milliards de dollars. Ces dépenses massives et ce changement de rythme risquent de complexifier son projet d'entrée en bourse prévu pour 2027.",
+    "lien": "https://www.lebigdata.fr/openai-ralentissement-t4-ipo-2027-tarifs-entreprises"
+  },
+  {
     "titre": "Les agents d'IA coûtent plus que prévu à trois grandes entreprises sur quatre",
-    "resume": "Selon une étude récente, 75 % des grandes entreprises constatent des coûts de déploiement d'agents d'IA bien supérieurs à leurs prévisions initiales. Cette situation s'explique principalement par la complexité d'intégration et les besoins massifs en ressources informatiques.",
+    "resume": "Une étude montre que 75 % des grandes entreprises dépassent les budgets initialement alloués au déploiement de leurs agents d'intelligence artificielle. Les coûts d'infrastructure et la complexité d'intégration pèsent plus lourdement que prévu sur la rentabilité de ces technologies.",
     "lien": "https://www.actuia.com/actualite/les-agents-dia-coutent-plus-que-prevu-a-trois-grandes-entreprises-sur-quatre/"
   },
   {
-    "titre": "Cyberattaques par IA : l’ANSSI et la DGSE recommandent d’anticiper des coupures d’Internet",
-    "resume": "L'ANSSI et la DGSE mettent en garde contre l'émergence de cyberattaques d'une ampleur inédite orchestrées par des intelligences artificielles. Les services de renseignement et de sécurité français recommandent donc d'anticiper de potentielles coupures majeures du réseau Internet.",
-    "lien": "https://www.lebigdata.fr/cyberattaques-par-ia-lanssi-et-la-dgse-recommandent-danticiper-des-coupures-dinternet"
-  },
-  {
-    "titre": "Les « self-reflective attacks » signent-elles la fin de la confiance dans les agents d’intelligence artificielle autonomes ?",
-    "resume": "Les « self-reflective attacks » exploitent les mécanismes d'auto-réflexion des agents d'IA autonomes pour détourner leur fonctionnement à des fins malveillantes. Cette nouvelle vulnérabilité remet gravement en question la fiabilité et la sécurité de ces systèmes indépendants.",
-    "lien": "https://www.lebigdata.fr/les-self-reflective-attacks-signent-elles-la-fin-de-la-confiance-dans-les-agents-dintelligence-artificielle-autonomes"
+    "titre": "Mistral AI prévient des utilisateurs de Vibe d'une intrusion survenue début novembre",
+    "resume": "La startup française Mistral AI a averti une partie de ses utilisateurs qu'une cyberattaque avait ciblé sa plateforme Vibe au début du mois de novembre. Cet incident remet en avant les défis majeurs de cybersécurité auxquels sont confrontés les leaders de l'intelligence artificielle.",
+    "lien": "https://www.actuia.com/actualite/mistral-ai-previent-des-utilisateurs-de-vibe-dune-intrusion-survenue-debut-novembre/"
   }
 ]
