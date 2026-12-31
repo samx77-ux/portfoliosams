@@ -1,17 +1,17 @@
 [
   {
+    "titre": "Mistral AI prévient des utilisateurs de Vibe d'une intrusion survenue début novembre",
+    "resume": "La pépite française Mistral AI a averti ses utilisateurs qu'un accès non autorisé avait touché sa plateforme Vibe début novembre. Cet incident remet en lumière les défis majeurs de cybersécurité auxquels font face les acteurs émergents de l'IA.",
+    "lien": "https://www.actuia.com/actualite/mistral-ai-previent-des-utilisateurs-de-vibe-dune-intrusion-survenue-debut-novembre/"
+  },
+  {
     "titre": "Nvidia : ses puces sont retrouvées dans des drones iraniens visant l’armée américaine",
-    "resume": "Des composants électroniques conçus par Nvidia ont été découverts dans des drones militaires iraniens ciblant les forces américaines. Cette révélation soulève d'importantes questions sur l'efficacité des sanctions et le contrôle de la chaîne d'approvisionnement des puces avancées.",
+    "resume": "Des puces électroniques conçues par Nvidia ont été découvertes au sein de drones d'attaque iraniens ciblant des forces américaines. Cette situation met en évidence la difficulté d'empêcher le détournement de technologies stratégiques malgré les contrôles à l'exportation.",
     "lien": "https://www.lebigdata.fr/nvidia-ses-puces-sont-retrouvees-dans-des-drones-iraniens-visant-larmee-americaine"
   },
   {
     "titre": "Cyera lève 1 milliard de dollars pour la sécurité des agents IA",
-    "resume": "La entreprise de cybersécurité Cyera a bouclé un tour de table spectaculaire d'un milliard de dollars pour protéger les données exploitées par les agents autonomes. Cet investissement massif illustre l'urgence cruciale d'encadrer et de sécuriser les déploiements d'IA au sein des entreprises.",
+    "resume": "La société Cyera a réalisé une levée de fonds spectaculaire d'un milliard de dollars pour sécuriser les données traitées par les agents autonomes. Ce financement historique démontre que la cybersécurité est devenue un enjeu financier et stratégique prioritaire dans l'écosystème de l'IA.",
     "lien": "https://www.lebigdata.fr/cyera-leve-1-milliard-securite-agents-ia"
-  },
-  {
-    "titre": "Mistral AI prévient des utilisateurs de Vibe d'une intrusion survenue début novembre",
-    "resume": "Le flagship français de l'intelligence artificielle a prévenu ses utilisateurs qu'un accès non autorisé avait affecté sa plateforme Vibe au début du mois. L'entreprise a rapidement corrigé la vulnérabilité tout en invitant les comptes ciblés à renforcer la sécurité de leurs identifiants.",
-    "lien": "https://www.actuia.com/actualite/mistral-ai-previent-des-utilisateurs-de-vibe-dune-intrusion-survenue-debut-novembre/"
   }
 ]
