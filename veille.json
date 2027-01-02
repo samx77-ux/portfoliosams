@@ -1,17 +1,17 @@
 [
   {
-    "titre": "Mistral AI prévient des utilisateurs de Vibe d'une intrusion survenue début novembre",
-    "resume": "La pépite française Mistral AI a averti ses utilisateurs qu'un accès non autorisé avait touché sa plateforme Vibe début novembre. Cet incident remet en lumière les défis majeurs de cybersécurité auxquels font face les acteurs émergents de l'IA.",
-    "lien": "https://www.actuia.com/actualite/mistral-ai-previent-des-utilisateurs-de-vibe-dune-intrusion-survenue-debut-novembre/"
-  },
-  {
     "titre": "Nvidia : ses puces sont retrouvées dans des drones iraniens visant l’armée américaine",
-    "resume": "Des puces électroniques conçues par Nvidia ont été découvertes au sein de drones d'attaque iraniens ciblant des forces américaines. Cette situation met en évidence la difficulté d'empêcher le détournement de technologies stratégiques malgré les contrôles à l'exportation.",
+    "resume": "Des composants électroniques conçus par Nvidia ont été découverts au sein de drones iraniens utilisés contre les forces armées américaines. Cette découverte met en lumière la difficulté de contrôler les chaînes d'approvisionnement mondiales et le contournement des sanctions sur les puces de haute technologie.",
     "lien": "https://www.lebigdata.fr/nvidia-ses-puces-sont-retrouvees-dans-des-drones-iraniens-visant-larmee-americaine"
   },
   {
-    "titre": "Cyera lève 1 milliard de dollars pour la sécurité des agents IA",
-    "resume": "La société Cyera a réalisé une levée de fonds spectaculaire d'un milliard de dollars pour sécuriser les données traitées par les agents autonomes. Ce financement historique démontre que la cybersécurité est devenue un enjeu financier et stratégique prioritaire dans l'écosystème de l'IA.",
-    "lien": "https://www.lebigdata.fr/cyera-leve-1-milliard-securite-agents-ia"
+    "titre": "Claude a transmis pendant deux ans et demi des titres de conversations à un prestataire antifraude",
+    "resume": "Anthropic a révélé avoir partagé de manière involontaire des intitulés de discussions de ses utilisateurs avec un sous-traitant externe pendant trente mois. Cet incident soulève d'importantes interrogations concernant la confidentialité et la gestion des données personnelles chez l'un des leaders de l'IA générative.",
+    "lien": "https://www.actuia.com/actualite/claude-a-transmis-pendant-deux-ans-et-demi-des-titres-de-conversations-a-un-prestataire-antifraude/"
+  },
+  {
+    "titre": "Les agents d'IA coûtent plus que prévu à trois grandes entreprises sur quatre",
+    "resume": "Une vaste enquête indique que la plupart des grandes sociétés subissent des dépenses d'infrastructure et d'intégration d'agents IA bien au-delà de leurs estimations initiales. Cette réalité financière contraint de nombreux dirigeants à réévaluer la rentabilité réelle et le rythme de déploiement de ces technologies.",
+    "lien": "https://www.actuia.com/actualite/les-agents-dia-coutent-plus-que-prevu-a-trois-grandes-entreprises-sur-quatre/"
   }
 ]
